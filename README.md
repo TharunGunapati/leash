@@ -38,7 +38,7 @@ Works with **any** agent: Claude Code, Copilot, Cursor, Aider, Codex, Gemini CLI
 pip install git+https://github.com/TharunGunapati/leash
 ```
 
-Needs Python 3.9+ and git 2.23+. No other dependencies.
+Needs Python 3.10+ and git 2.23+. No other dependencies.
 
 ## Use it
 
