@@ -12,7 +12,7 @@ from . import __version__, core
 
 # ------------------------------------------------------------------------ colour
 
-_COLOR = sys.stdout.isatty() and os.environ.get("NO_COLOR") is None
+_COLOR = (sys.stdout.isatty() or bool(os.environ.get("FORCE_COLOR"))) and os.environ.get("NO_COLOR") is None
 
 
 def _c(code: str, text: str) -> str:

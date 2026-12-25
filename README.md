@@ -2,6 +2,12 @@
 
 **Keep your AI coding agent on a leash.** It may only change the files you allow.
 
+[![tests](https://github.com/TharunGunapati/leash/actions/workflows/tests.yml/badge.svg)](https://github.com/TharunGunapati/leash/actions/workflows/tests.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+![Leash catching an AI agent that edited files outside its task, then undoing them](assets/demo.gif)
+
 You ask your AI assistant to fix the login button.
 It fixes the button… and also quietly edits your database schema, deletes a config file and adds a "helper" you never asked for.
 Your app breaks, and you have no idea why.
